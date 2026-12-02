@@ -6,3 +6,8 @@ playwright-report
 test-results
 blob-report
 .vercel
+
+# Secrets
+.env
+.env.*
+!.env.example
