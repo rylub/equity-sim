@@ -1,6 +1,6 @@
 # Equity Sim
 
-[![CI](https://github.com/OWNER/equity-sim/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/equity-sim/actions/workflows/ci.yml)
+[![CI](https://github.com/rylub/equity-sim/actions/workflows/ci.yml/badge.svg)](https://github.com/rylub/equity-sim/actions/workflows/ci.yml)
 
 **What's your startup equity actually worth?** Model a company from founding through SAFEs and priced rounds, watch ownership dilute, then pick a sale price and see exactly who gets paid what.
 
